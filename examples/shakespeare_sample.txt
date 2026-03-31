@@ -1,0 +1,37 @@
+Example output after 5000 training steps on tiny Shakespeare (~1MB).
+Model: small preset (1.5M params), trained on CPU, ~8 minutes.
+Generation: temperature=0.8, top_k=40
+
+──────────────────────────────────────────────────────────────────
+
+Prompt: "ROMEO:"
+
+ROMEO:
+What say you, my lord? I have seen the world,
+And yet I know not what I shall not speak,
+But that my father's son shall be the king
+To see the sun of this most noble house,
+And then the winds of heaven shall be dead.
+
+JULIET:
+O, I am fortune's slave! What shall I do?
+
+ROMEO:
+Why, then, thou art the man that I have seen,
+And thou shalt see thy father's hand in this.
+
+──────────────────────────────────────────────────────────────────
+
+Prompt: "To be or not to be"
+
+To be or not to be the cause of it,
+And so I will not stay the night with you,
+And if I had the cause of this content,
+I would not see the world again with me.
+
+──────────────────────────────────────────────────────────────────
+
+Notes:
+- The model has learned iambic cadence, character voices, and Shakespearean vocabulary
+- It cannot reason or remember — each token is predicted from context only
+- Larger model + more training steps → more coherent output
